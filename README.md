@@ -1,5 +1,15 @@
 # 【USB 网卡】USB3.0 的 2.5G 速率 USB 网卡
 
+> **作者声明**
+>
+> 本仓库是该开源硬件项目的 GitHub 文档仓库,完整 EDA 工程文件托管在[嘉立创开源硬件平台](https://oshwhub.com/ssj1322320585/rtl8156b)。
+> 项目本着分享精神开源,仅供学习交流与硬件参考;若你参考本设计、修改或进行二次开发,请在你的项目说明中附上以下原始链接,尊重原作者劳动成果:
+>
+> - 原始 GitHub 仓库:<https://github.com/shesongjiang/rtl8156b-usb-2.5g-nic>
+> - 立创开源项目:<https://oshwhub.com/ssj1322320585/rtl8156b>
+>
+> 如有疑问、交流或合作意向,请联系作者邮箱:1322320585@qq.com
+
 > **立创开源平台项目地址(含完整 EDA 工程、附件资料):**
 > <https://oshwhub.com/ssj1322320585/rtl8156b>
 
@@ -7,8 +17,8 @@
 
 ## 实物图片
 
-![](https://image.lceda.cn/oshwhub/2b263e40f4bc40edb247af6989047c76.jpg)
-![](https://image.lceda.cn/oshwhub/3cd8e1c458a04c29b5d95e7b7e5419ff.jpg)
+![](images/2b263e40f4bc40edb247af6989047c76.jpg)
+![](images/3cd8e1c458a04c29b5d95e7b7e5419ff.jpg)
 
 ## 硬件设计
 
@@ -21,7 +31,7 @@
 
 Realtek RTL8156B-CG / RTL8156BS-CG 是 10/100/1000M/2.5G 以太网控制器,结合四速 IEEE 802.3 兼容 MAC(带四速以太网收发器)、USB 3.0 总线控制器和嵌入式存储器,采用先进的数字信号处理器技术和混合模式信号技术。
 
-![](https://image.lceda.cn/oshwhub/2e188e6e8e78407fa36995936bf301e1.png)
+![](images/2e188e6e8e78407fa36995936bf301e1.png)
 
 主要特性:
 
@@ -41,7 +51,7 @@ Realtek RTL8156B-CG / RTL8156BS-CG 是 10/100/1000M/2.5G 以太网控制器,结�
 - <https://oshwhub.com/vvwall/tao_net>
 - <https://oshwhub.com/gamefunc/rtl8156-vl822-fe2.1-quan-yan-zheng-wan-bi>
 
-![](https://image.lceda.cn/oshwhub/cb82b99108e84975bad964a47738436c.png)
+![](images/cb82b99108e84975bad964a47738436c.png)
 
 ### USB 接口模块
 
@@ -63,7 +73,7 @@ Realtek RTL8156B-CG / RTL8156BS-CG 是 10/100/1000M/2.5G 以太网控制器,结�
 - DC-DC 使用 RT8096 输出 0.9V(0.9 = 0.6×(1+5/10));电感 3.3uH(实际 0.9V 用 1uH 更优);输出电容按规格书 10uF 即可
 - LDO 使用 RT9080-33GJ5 固定输出 3.3V,无需其他外围器件
 
-![](https://image.lceda.cn/oshwhub/222fc8fedee7440aa4bd3baa83a275ff.png)
+![](images/222fc8fedee7440aa4bd3baa83a275ff.png)
 
 ### 外观设计
 
